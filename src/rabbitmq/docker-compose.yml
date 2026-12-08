@@ -1,0 +1,76 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official RabbitMQ image, management variant (the
+    # management plugin and web interface are enabled in
+    # this variant; the plain variant has no web interface
+    # for the TOS app entry to open), version-pinned.
+    image: rabbitmq:4.4.1-management
+    container_name: __APP_ID__
+    # Fixed hostname: RabbitMQ stores its data per node
+    # name (rabbit@<hostname>) inside the data folder, so
+    # the hostname must stay the same across restarts and
+    # recreations or the broker would start with a fresh
+    # empty node next to the old data.
+    hostname: rabbitmq
+    restart: unless-stopped
+    volumes:
+      # The image's declared Volume and data directory
+      # (RABBITMQ_DATA_DIR=/var/lib/rabbitmq): the node
+      # database (users, virtual hosts, queues and
+      # messages) lives here. Mounting the TOS data folder
+      # keeps it across restarts and upgrades. An empty
+      # data folder is safe: the broker initializes a
+      # fresh node on first start. Back this folder up
+      # with the rest of the NAS data and keep it private.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/rabbitmq
+    # Management web interface and HTTP API only (port
+    # 15672 inside the container). The AMQP port (5672)
+    # and the other ports the image exposes (4369, 5671,
+    # 15671, 15691, 15692, 25672) are not published (the
+    # single-port policy, same as the other apps), so
+    # AMQP clients cannot connect to this package
+    # directly; queues, exchanges and messages are
+    # managed through the web interface and HTTP API.
+    ports:
+      - "18147:15672"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User and
+    # starts as root by design; its entrypoint chowns the
+    # data folder and drops privileges to the image's own
+    # rabbitmq user (gosu) before exec'ing the server, so
+    # the package leaves the image's own user handling
+    # alone.
+    # No entrypoint/command override and no default-user
+    # environment variables: no credential is packaged.
+    # On first start the broker creates the upstream
+    # default administrator guest / guest, and the
+    # official image disables RabbitMQ's loopback-only
+    # restriction for it (loopback_users.guest = false in
+    # the image's 10-defaults.conf), so guest can sign in
+    # from the LAN. Sign in immediately after installing,
+    # create your own administrator account and delete or
+    # change the guest account; until then anyone who can
+    # reach the port can sign in as administrator. The
+    # web interface and HTTP API are plain HTTP, so use
+    # it only on a trusted LAN and never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages).
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The
+      # probe is RabbitMQ's own diagnostics ping: it exits
+      # 0 while the node is running and answers, and
+      # non-zero when it cannot reach the node (both
+      # verified live).
+      test: ["CMD", "rabbitmq-diagnostics", "-q", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 120s
+
+x-app-meta:
+  web:
+    port: 18147
+    protocol: http

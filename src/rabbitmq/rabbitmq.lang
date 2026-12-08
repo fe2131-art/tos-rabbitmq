@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the RabbitMQ TOS 7 Docker application.
+# File name MUST be: rabbitmq.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ 是 TerraMaster NAS 上的开源消息代理：可在网页界面和 HTTP API 中管理队列、交换机和消息。基于官方 RabbitMQ management 容器镜像打包（MPL-2.0），单个容器；数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。仅发布管理界面：AMQP 端口未发布，因此 AMQP 客户端无法直接连接。首次使用时请以默认管理员 guest / guest 登录，然后立即创建自己的管理员并删除或修改 guest 账户。明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。"
+
+[zh-hk]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ 是 TerraMaster NAS 上的開源訊息代理：可在網頁介面和 HTTP API 中管理佇列、交換器和訊息。基於官方 RabbitMQ management 容器映像打包（MPL-2.0），單個容器；資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。僅發布管理介面：AMQP 連接埠未發布，因此 AMQP 用戶端無法直接連接。首次使用時請以預設管理員 guest / guest 登入，然後立即建立自己的管理員並刪除或修改 guest 帳戶。明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。"
+
+[en-us]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ is an open-source message broker for your TerraMaster NAS: manage queues, exchanges and messages in the web interface and HTTP API. Packaged from the official RabbitMQ management container image (MPL-2.0), a single container; data is stored in the TOS data folder, so back it up with the rest of your NAS data. Only the management interface is published: the AMQP port is not published, so AMQP clients cannot connect directly. On first use, sign in with the default administrator guest / guest, then immediately create your own administrator and delete or change the guest account. Plain HTTP, trusted LAN only, never expose it to the internet."
+
+[ko-kr]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ는 TerraMaster NAS에서 사용하는 오픈소스 메시지 브로커로, 웹 인터페이스와 HTTP API에서 큐, 익스체인지, 메시지를 관리할 수 있습니다. 공식 RabbitMQ management 컨테이너 이미지(MPL-2.0)로 패키징된 단일 컨테이너이며, 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. 관리 인터페이스만 게시됩니다. AMQP 포트는 게시되지 않으므로 AMQP 클라이언트는 직접 연결할 수 없습니다. 처음 사용할 때는 기본 관리자 guest / guest로 로그인한 뒤 즉시 자신의 관리자 계정을 만들고 guest 계정을 삭제하거나 변경하십시오. 평문 HTTP이므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오."
+
+[ja-jp]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ は TerraMaster NAS 上のオープンソースのメッセージブローカーで、Web インターフェースと HTTP API でキュー、エクスチェンジ、メッセージを管理できます。公式 RabbitMQ management コンテナイメージ（MPL-2.0）でパッケージングした単一コンテナで、データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。公開されるのは管理インターフェースのみで、AMQP ポートは公開されないため、AMQP クライアントは直接接続できません。初回は既定の管理者 guest / guest でサインインし、すぐに自分の管理者アカウントを作成して guest アカウントを削除または変更してください。平文 HTTP のため、信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。"
+
+[de-de]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ ist ein Open-Source-Message-Broker für Ihr TerraMaster NAS: Verwalten Sie Warteschlangen, Exchanges und Nachrichten in der Weboberfläche und über die HTTP-API. Gepackt aus dem offiziellen RabbitMQ-Management-Container-Image (MPL-2.0), ein einzelner Container; Daten liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Veröffentlicht ist nur die Verwaltungsoberfläche: Der AMQP-Port ist nicht veröffentlicht, sodass AMQP-Clients sich nicht direkt verbinden können. Melden Sie sich bei der ersten Verwendung mit dem Standardadministrator guest / guest an, erstellen Sie dann sofort Ihr eigenes Administratorkonto und löschen oder ändern Sie das guest-Konto. Unverschlüsseltes HTTP, nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben."
+
+[fr-fr]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ est un courtier de messages open source pour votre NAS TerraMaster : gérez les files, les exchanges et les messages dans l'interface Web et l'API HTTP. Package créé à partir de l'image de conteneur officielle RabbitMQ management (MPL-2.0), un seul conteneur ; les données sont stockées dans le dossier de données TOS, sauvegardez-le avec le reste de vos données NAS. Seule l'interface d'administration est publiée : le port AMQP n'est pas publié, donc les clients AMQP ne peuvent pas se connecter directement. À la première utilisation, connectez-vous avec l'administrateur par défaut guest / guest, puis créez immédiatement votre propre administrateur et supprimez ou modifiez le compte guest. HTTP en clair, réseau local de confiance uniquement, ne l'exposez jamais à Internet."
+
+[it-it]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ è un broker di messaggi open source per il tuo NAS TerraMaster: gestisci code, exchange e messaggi nell'interfaccia Web e tramite l'API HTTP. Pacchetto basato sull'immagine container ufficiale RabbitMQ management (MPL-2.0), un singolo container; i dati sono archiviati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. È pubblicata solo l'interfaccia di gestione: la porta AMQP non è pubblicata, quindi i client AMQP non possono collegarsi direttamente. Al primo utilizzo accedi con l'amministratore predefinito guest / guest, poi crea subito il tuo amministratore ed elimina o modifica l'account guest. HTTP in chiaro, solo su LAN fidata, non esporlo mai a Internet."
+
+[es-es]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ es un agente de mensajes de código abierto para tu NAS TerraMaster: gestiona colas, exchanges y mensajes en la interfaz web y la API HTTP. Empaquetado desde la imagen de contenedor oficial RabbitMQ management (MPL-2.0), un solo contenedor; los datos se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. Solo se publica la interfaz de administración: el puerto AMQP no se publica, así que los clientes AMQP no pueden conectarse directamente. En el primer uso, inicia sesión con el administrador predeterminado guest / guest y crea de inmediato tu propio administrador y elimina o cambia la cuenta guest. HTTP sin cifrar, solo en una LAN de confianza, nunca lo expongas a Internet."
+
+[hu-hu]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "A RabbitMQ nyílt forráskódú üzenetközvetítő a TerraMaster NAS-hoz: a webes felületen és a HTTP API-n keresztül kezelheti a sorokat, az exchange-eket és az üzeneteket. A hivatalos RabbitMQ management konténerkép (MPL-2.0) alapján csomagolva, egyetlen konténer; az adatok a TOS adatmappájában tárolódnak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. Csak a felügyeleti felület van közzétéve: az AMQP-port nincs közzétéve, így az AMQP-kliensek nem tudnak közvetlenül csatlakozni. Első használatkor jelentkezzen be az alapértelmezett guest / guest rendszergazdával, majd azonnal hozza létre saját rendszergazdáját, és törölje vagy módosítsa a guest fiókot. Titkosítatlan HTTP, csak megbízható LAN-on, soha ne tegye ki az internetnek."
+
+[pl-pl]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ to otwartoźródłowy broker komunikatów dla Twojego NAS TerraMaster: zarządzaj kolejkami, wymianami (exchange) i komunikatami w interfejsie internetowym i przez API HTTP. Spakowano na podstawie oficjalnego obrazu kontenera RabbitMQ management (MPL-2.0), jeden kontener; dane są przechowywane w folderze danych TOS, więc twórz ich kopię zapasową wraz z resztą danych NAS. Opublikowany jest tylko interfejs zarządzania: port AMQP nie jest opublikowany, więc klienci AMQP nie mogą łączyć się bezpośrednio. Przy pierwszym użyciu zaloguj się jako domyślny administrator guest / guest, a następnie od razu utwórz własne konto administratora i usuń lub zmień konto guest. Nieszyfrowane HTTP, tylko w zaufanej sieci LAN, nigdy nie wystawiaj go do Internetu."
+
+[tr-tr]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ, TerraMaster NAS'ınız için açık kaynaklı bir mesaj aracısıdır: kuyrukları, exchange'leri ve mesajları web arayüzünde ve HTTP API üzerinden yönetin. Resmi RabbitMQ management kapsayıcı görüntüsünden (MPL-2.0) paketlenmiştir, tek kapsayıcı; veriler TOS veri klasöründe saklanır, bu yüzden NAS verilerinizin geri kalanıyla birlikte yedekleyin. Yalnızca yönetim arayüzü yayınlanır: AMQP bağlantı noktası yayınlanmaz, bu nedenle AMQP istemcileri doğrudan bağlanamaz. İlk kullanımda varsayılan yönetici guest / guest ile oturum açın, ardından hemen kendi yöneticinizi oluşturup guest hesabını silin veya değiştirin. Düz HTTP, yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın."
+
+[ru-ru]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ — брокер сообщений с открытым исходным кодом для вашего NAS TerraMaster: управляйте очередями, обменниками (exchange) и сообщениями в веб-интерфейсе и через HTTP API. Пакет собран из официального образа контейнера RabbitMQ management (MPL-2.0), один контейнер; данные хранятся в папке данных TOS, поэтому делайте её резервную копию вместе с остальными данными NAS. Опубликован только интерфейс управления: порт AMQP не опубликован, поэтому клиенты AMQP не могут подключаться напрямую. При первом использовании войдите как администратор по умолчанию guest / guest, затем сразу создайте собственного администратора и удалите или измените учётную запись guest. Нешифрованный HTTP, только в доверенной локальной сети, никогда не открывайте доступ из Интернета."
+
+[pt-pt]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "O RabbitMQ é um corretor de mensagens de código aberto para o seu NAS TerraMaster: gira filas, exchanges e mensagens na interface Web e na API HTTP. Empacotado a partir da imagem de contentor oficial RabbitMQ management (MPL-2.0), um único contentor; os dados são guardados na pasta de dados TOS, por isso faça cópia de segurança juntamente com o resto dos dados do NAS. Só a interface de gestão é publicada: a porta AMQP não é publicada, pelo que os clientes AMQP não se podem ligar diretamente. Na primeira utilização, inicie sessão com o administrador predefinido guest / guest e crie de imediato o seu próprio administrador e elimine ou altere a conta guest. HTTP simples, apenas numa LAN de confiança, nunca o exponha à Internet."
+
+[cs-cz]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ je open-source zprostředkovatel zpráv pro váš NAS TerraMaster: spravujte fronty, exchange a zprávy ve webovém rozhraní a přes HTTP API. Zabalené z oficiálního kontejnerového obrazu RabbitMQ management (MPL-2.0), jediný kontejner; data jsou uložena ve složce dat TOS, zálohujte ji tedy spolu se zbytkem dat NAS. Zveřejněno je pouze rozhraní pro správu: port AMQP zveřejněn není, takže klienti AMQP se nemohou připojit přímo. Při prvním použití se přihlaste jako výchozí správce guest / guest a poté okamžitě vytvořte vlastního správce a účet guest smažte nebo změňte. Nešifrované HTTP, pouze v důvěryhodné síti LAN, nikdy jej nevystavujte internetu."
+
+[da-dk]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ er en open source-meddelelsesmægler til din TerraMaster NAS: Administrer køer, exchanges og meddelelser i webgrænsefladen og via HTTP-API'et. Pakket fra det officielle RabbitMQ management-containerimage (MPL-2.0), én container; data gemmes i TOS-datamappen, så sikkerhedskopiér den sammen med resten af dine NAS-data. Kun administrationsgrænsefladen er offentliggjort: AMQP-porten er ikke offentliggjort, så AMQP-klienter kan ikke forbinde direkte. Log ved første brug ind med standardadministratoren guest / guest, opret derefter straks din egen administrator, og slet eller ændr guest-kontoen. Ukrypteret HTTP, kun på et betroet LAN, eksponér den aldrig mod internettet."
+
+[nl-nl]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ is een open-source message broker voor je TerraMaster NAS: beheer wachtrijen, exchanges en berichten in de webinterface en via de HTTP-API. Verpakt vanuit de officiële RabbitMQ management-containerimage (MPL-2.0), één container; gegevens worden opgeslagen in de TOS-datamap, maak er dus een back-up van samen met de rest van je NAS-gegevens. Alleen de beheerinterface wordt gepubliceerd: de AMQP-poort wordt niet gepubliceerd, dus AMQP-clients kunnen niet rechtstreeks verbinden. Meld je bij het eerste gebruik aan met de standaardbeheerder guest / guest, maak daarna onmiddellijk je eigen beheerder aan en verwijder of wijzig het guest-account. Onversleuteld HTTP, alleen op een vertrouwd LAN, stel het nooit bloot aan internet."
+
+[nb-no]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ er en åpen kildekode-meldingsmegler for din TerraMaster NAS: Administrer køer, exchanges og meldinger i webgrensesnittet og via HTTP-API-et. Pakket fra det offisielle RabbitMQ management-beholderbildet (MPL-2.0), én beholder; data lagres i TOS-datamappen, så sikkerhetskopier den sammen med resten av NAS-dataene dine. Kun administrasjonsgrensesnittet er publisert: AMQP-porten er ikke publisert, så AMQP-klienter kan ikke koble til direkte. Logg inn med standardadministratoren guest / guest ved første bruk, opprett deretter umiddelbart din egen administrator, og slett eller endre guest-kontoen. Ukryptert HTTP, kun på et pålitelig LAN, eksponer den aldri mot internett."
+
+[sv-se]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ är en meddelandemäklare med öppen källkod för din TerraMaster NAS: Hantera köer, exchanges och meddelanden i webbgränssnittet och via HTTP-API:t. Paketerad från den officiella RabbitMQ management-containeravbildningen (MPL-2.0), en enda container; data lagras i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av dina NAS-data. Endast administrationsgränssnittet publiceras: AMQP-porten publiceras inte, så AMQP-klienter kan inte ansluta direkt. Logga in med standardadministratören guest / guest vid första användningen, skapa sedan omedelbart din egen administratör och ta bort eller ändra guest-kontot. Okrypterad HTTP, endast på ett betrott LAN, exponera den aldrig mot internet."
+
+[el-gr]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "Το RabbitMQ είναι ένας μεσίτης μηνυμάτων ανοιχτού κώδικα για το TerraMaster NAS σας: διαχειριστείτε ουρές, exchanges και μηνύματα στη διεπαφή ιστού και μέσω του HTTP API. Συσκευασμένο από την επίσημη εικόνα κοντέινερ RabbitMQ management (MPL-2.0), ένα μόνο κοντέινερ· τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS σας. Δημοσιεύεται μόνο η διεπαφή διαχείρισης: η θύρα AMQP δεν δημοσιεύεται, οπότε οι πελάτες AMQP δεν μπορούν να συνδεθούν απευθείας. Στην πρώτη χρήση συνδεθείτε με τον προεπιλεγμένο διαχειριστή guest / guest και αμέσως μετά δημιουργήστε τον δικό σας διαχειριστή και διαγράψτε ή αλλάξτε τον λογαριασμό guest. Απλό HTTP, μόνο σε αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο."
+
+[ro-ro]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ este un broker de mesaje open source pentru NAS-ul dvs. TerraMaster: gestionați cozi, exchange-uri și mesaje în interfața web și prin API-ul HTTP. Ambalat din imaginea oficială de container RabbitMQ management (MPL-2.0), un singur container; datele sunt stocate în folderul de date TOS, așa că faceți o copie de rezervă împreună cu restul datelor NAS. Este publicată doar interfața de administrare: portul AMQP nu este publicat, așa că clienții AMQP nu se pot conecta direct. La prima utilizare, conectați-vă cu administratorul implicit guest / guest, apoi creați imediat propriul administrator și ștergeți sau schimbați contul guest. HTTP simplu, doar într-o rețea LAN de încredere, nu îl expuneți niciodată la internet."
+
+[th-th]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ คือตัวกลางข้อความโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ จัดการคิว เอ็กซ์เชนจ์ และข้อความในเว็บอินเทอร์เฟซและ HTTP API แพ็กเกจจากอิมเมจคอนเทนเนอร์ RabbitMQ management อย่างเป็นทางการ (MPL-2.0) คอนเทนเนอร์เดียว ข้อมูลจะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ เผยแพร่เฉพาะอินเทอร์เฟซการจัดการเท่านั้น พอร์ต AMQP ไม่ได้เผยแพร่ ดังนั้นไคลเอนต์ AMQP จึงเชื่อมต่อโดยตรงไม่ได้ ในการใช้งานครั้งแรก ให้ลงชื่อเข้าใช้ด้วยผู้ดูแลระบบเริ่มต้น guest / guest จากนั้นสร้างผู้ดูแลระบบของคุณเองทันทีและลบหรือเปลี่ยนบัญชี guest HTTP แบบธรรมดา ใช้เฉพาะบน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ตเด็ดขาด"
+
+[vi-vn]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ là trình môi giới tin nhắn mã nguồn mở cho NAS TerraMaster của bạn: quản lý hàng đợi, exchange và tin nhắn trong giao diện web và qua API HTTP. Được đóng gói từ hình ảnh container RabbitMQ management chính thức (MPL-2.0), một container duy nhất; dữ liệu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Chỉ giao diện quản trị được công bố: cổng AMQP không được công bố, vì vậy máy khách AMQP không thể kết nối trực tiếp. Lần đầu sử dụng, hãy đăng nhập bằng quản trị viên mặc định guest / guest, sau đó tạo ngay quản trị viên của riêng bạn và xóa hoặc thay đổi tài khoản guest. HTTP thuần, chỉ dùng trên LAN đáng tin cậy và không bao giờ mở ra Internet."
+
+[id-id]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ adalah broker pesan sumber terbuka untuk NAS TerraMaster Anda: kelola antrean, exchange, dan pesan di antarmuka web dan API HTTP. Dikemas dari image kontainer RabbitMQ management resmi (MPL-2.0), satu kontainer; data disimpan di folder data TOS, jadi cadangkan bersama data NAS Anda lainnya. Hanya antarmuka manajemen yang diterbitkan: port AMQP tidak diterbitkan, jadi klien AMQP tidak dapat terhubung langsung. Pada penggunaan pertama, masuk dengan administrator default guest / guest, lalu segera buat administrator Anda sendiri dan hapus atau ubah akun guest. HTTP biasa, hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet."
+
+[ar-sa]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ هو وسيط رسائل مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: أدر قوائم الانتظار والمبادلات (exchanges) والرسائل في واجهة الويب وعبر HTTP API. مُعبأ من صورة حاوية RabbitMQ management الرسمية (MPL-2.0)، حاوية واحدة؛ تُحفظ البيانات في مجلد بيانات TOS، لذا انسخه احتياطيًا مع بقية بيانات NAS. تُنشر واجهة الإدارة فقط: منفذ AMQP غير منشور، لذا لا يمكن لعملاء AMQP الاتصال مباشرة. عند أول استخدام، سجّل الدخول بالمسؤول الافتراضي guest / guest، ثم أنشئ مسؤولك الخاص فورًا واحذف حساب guest أو غيّره. HTTP عادي، على شبكة LAN موثوقة فقط ولا تعرضه أبدًا للإنترنت."
+
+[he-il]
+name = "RabbitMQ"
+auth = "__PUBLISHER__"
+descript = "RabbitMQ הוא מתווך הודעות בקוד פתוח עבור ה-TerraMaster NAS שלך: נהל תורים, exchanges והודעות בממשק האינטרנט ובאמצעות HTTP API. נארז מתמונת המכולה הרשמית RabbitMQ management (MPL-2.0), מכולה אחת; הנתונים נשמרים בתיקיית הנתונים של TOS, לכן גבה אותה עם שאר נתוני ה-NAS שלך. רק ממשק הניהול מפורסם: פורט ה-AMQP אינו מפורסם, כך שלקוחות AMQP אינם יכולים להתחבר ישירות. בשימוש הראשון התחבר עם מנהל ברירת המחדל guest / guest, ולאחר מכן צור מיד מנהל משלך ומחק או שנה את חשבון ה-guest. HTTP רגיל, רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט."
