@@ -8,6 +8,8 @@ services:
     # for the TOS app entry to open), version-pinned.
     image: rabbitmq:4.4.1-management
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     # Fixed hostname: RabbitMQ stores its data per node
     # name (rabbit@<hostname>) inside the data folder, so
     # the hostname must stay the same across restarts and
@@ -15,15 +17,15 @@ services:
     # empty node next to the old data.
     hostname: rabbitmq
     restart: unless-stopped
+    # The image's declared Volume and data directory
+    # (RABBITMQ_DATA_DIR=/var/lib/rabbitmq): the node
+    # database (users, virtual hosts, queues and
+    # messages) lives here. Mounting the TOS data folder
+    # keeps it across restarts and upgrades. An empty
+    # data folder is safe: the broker initializes a
+    # fresh node on first start. Back this folder up
+    # with the rest of the NAS data and keep it private.
     volumes:
-      # The image's declared Volume and data directory
-      # (RABBITMQ_DATA_DIR=/var/lib/rabbitmq): the node
-      # database (users, virtual hosts, queues and
-      # messages) lives here. Mounting the TOS data folder
-      # keeps it across restarts and upgrades. An empty
-      # data folder is safe: the broker initializes a
-      # fresh node on first start. Back this folder up
-      # with the rest of the NAS data and keep it private.
       - /Volume1/DockerAppData/__APP_ID__/data:/var/lib/rabbitmq
     # Management web interface and HTTP API only (port
     # 15672 inside the container). The AMQP port (5672)
@@ -37,7 +39,7 @@ services:
       - "18147:15672"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User and
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and
     # starts as root by design; its entrypoint chowns the
     # data folder and drops privileges to the image's own
     # rabbitmq user (gosu) before exec'ing the server, so
